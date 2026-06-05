@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaTwitter } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaTwitter, FaInstagram } from 'react-icons/fa';
 import './Footer.css';
 
 const Footer = () => {
@@ -14,7 +14,8 @@ const Footer = () => {
         <div className="footer-socials">
           <a href="#" className="social-icon"><FaGithub size={20} /></a>
           <a href="#" className="social-icon"><FaLinkedin size={20} /></a>
-          <a href="#" className="social-icon"><FaTwitter size={20} /></a>
+          <a href="https://x.com/WaigaReagan" target="_blank" rel="noopener noreferrer" className="social-icon"><FaTwitter size={20} /></a>
+          <a href="https://instagram.com/kraven_721" target="_blank" rel="noopener noreferrer" className="social-icon"><FaInstagram size={20} /></a>
         </div>
       </div>
     </footer>

@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { ArrowRight, Mail } from 'lucide-react';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaTwitter, FaInstagram } from 'react-icons/fa';
 import './Hero.css';
 
 const Hero = () => {
@@ -29,6 +29,8 @@ const Hero = () => {
             <div className="social-links">
               <a href="#" className="social-icon"><FaGithub size={24} /></a>
               <a href="#" className="social-icon"><FaLinkedin size={24} /></a>
+              <a href="https://x.com/WaigaReagan" target="_blank" rel="noopener noreferrer" className="social-icon"><FaTwitter size={24} /></a>
+              <a href="https://instagram.com/kraven_721" target="_blank" rel="noopener noreferrer" className="social-icon"><FaInstagram size={24} /></a>
               <a href="mailto:bautureagan@gmail.com" className="social-icon"><Mail size={24} /></a>
             </div>
           </div>
@@ -43,7 +45,7 @@ const Hero = () => {
       >
         <div className="glow-orb"></div>
         <div className="profile-container">
-          <img src="/profile.jpeg" alt="Waiga Reagan" className="profile-image" />
+          <img src="profile.jpeg" alt="Waiga Reagan" className="profile-image" />
         </div>
       </motion.div>
     </section>

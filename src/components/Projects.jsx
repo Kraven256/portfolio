@@ -7,7 +7,7 @@ const projects = [
   {
     title: 'InternUG Placement Portal',
     desc: 'A comprehensive Uganda Internship Placement Portal connecting students, companies, and administrators.',
-    image: '/internug.png',
+    image: 'internug.png',
     link: 'https://kraven256.github.io/Heavens/',
     github: 'https://github.com/kraven256/Heavens',
     tech: ['HTML', 'CSS', 'JavaScript']
@@ -15,7 +15,7 @@ const projects = [
   {
     title: 'E-Commerce Dashboard',
     desc: 'A modern styled dark-mode e-commerce web application dashboard.',
-    image: '/ecommerce.png',
+    image: 'ecommerce.png',
     link: '#',
     github: '#',
     tech: ['React', 'Node.js', 'Redux']
@@ -23,7 +23,7 @@ const projects = [
   {
     title: 'Fitness Tracker App',
     desc: 'A sleek mobile application UI design for fitness tracking with neon accents.',
-    image: '/fitness.png',
+    image: 'fitness.png',
     link: '#',
     github: '#',
     tech: ['React Native', 'Firebase']
@@ -31,7 +31,7 @@ const projects = [
   {
     title: 'Financial SaaS Analytics',
     desc: 'A professional dark-mode SaaS dashboard interface with complex data charts.',
-    image: '/saas.png',
+    image: 'saas.png',
     link: '#',
     github: '#',
     tech: ['React', 'TypeScript', 'Chart.js']
