@@ -1,0 +1,12 @@
+ /* App.css - Layout overrides and footer */
+main {
+  width: 100%;
+}
+
+.footer {
+  padding: 2rem 0;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  background: var(--surface-color);
+  color: var(--text-muted);
+}
